@@ -24,15 +24,32 @@ consistent with the vectors already stored in Qdrant.
 Create `Backend/.env` with your service settings:
 
 ```dotenv
-QDRANT_URL=https://your-qdrant-host
-QDRANT_API_KEY=your-qdrant-api-key
-QDRANT_COLLECTION=regulatory_docs
-
-OLLAMA_BASE_URL=http://localhost:11434
-OLLAMA_EMBED_MODEL=nomic-embed-text
-
-N8N_CHAT_WEBHOOK_URL=https://your-n8n-host/webhook/your-chat-endpoint
+N8N_CHAT_WEBHOOK_URL=http://localhost:5678/webhook/pdf-chat
 FRONTEND_ORIGIN=http://localhost:5173
+N8N_TIMEOUT_SECONDS=120
+
+QDRANT_URL={YOUR_QDRANT_URL}
+QDRANT_API_KEY={YOUR_QDRANT_API_KEY}
+
+OLLAMA_EMBED_MODEL=nomic-embed-text
+OLLAMA_BASE_URL=http://localhost:11434
+
+QDRANT_DENSE_VECTOR_NAME=dense
+QDRANT_SPARSE_VECTOR_NAME=sparse
+RETRIEVAL_MODE=dense
+RETRIEVAL_CANDIDATES=20
+RETRIEVAL_TOP_K=5
+
+
+RERANKER_PROVIDER=cohere
+COHERE_API_KEY=YOUR_COHERE_API_KEY
+COHERE_RERANK_MODEL=rerank-v3.5
+
+ENABLE_QDRANT_DEDUPE_DELETE=false
+N8N_CHAT_WEBHOOK_URL=http://localhost:5678/webhook/{ur-n8n-webhook-url}/chat
+
+FRONTEND_ORIGIN=http://localhost:5173
+N8N_TIMEOUT_SECONDS=120
 ```
 
 Keep API keys and webhook URLs private. The backend loads this file when started
