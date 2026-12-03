@@ -1,0 +1,15 @@
+[
+  {"id":"irs_direct","type":"direct","question":"What safeguards protect Federal Tax Information?","expected_sources":["IRS-1075_pdf2.pdf"]},
+  {"id":"irs_paraphrase","type":"paraphrase","question":"How should an agency prevent taxpayer records from being exposed or misused?","expected_sources":["IRS-1075_pdf2.pdf"]},
+  {"id":"mrm_direct","type":"direct","question":"What governance and validation practices are expected for model risk management?","expected_sources":["FRB-MRM-2026_pdf1.pdf","FRB-MRM-2026_pdf2.pdf"]},
+  {"id":"mrm_paraphrase","type":"paraphrase","question":"Who oversees model risk and how should model performance be independently checked?","expected_sources":["FRB-MRM-2026_pdf1.pdf","FRB-MRM-2026_pdf2.pdf"]},
+  {"id":"eu_article_15","type":"exact_clause","question":"What does Article 15 of the EU AI Act require for accuracy, robustness and cybersecurity?","expected_sources":["EU-AI-ACT.pdf"]},
+  {"id":"eu_high_risk","type":"direct","question":"What obligations apply to providers of high-risk AI systems under the EU AI Act?","expected_sources":["EU-AI-ACT.pdf"]},
+  {"id":"ear_license","type":"direct","question":"What factors determine whether an export needs a license under the EAR?","expected_sources":["EAR_pdf1.pdf","EAR_pdf2.pdf"]},
+  {"id":"ear_paraphrase","type":"paraphrase","question":"How do destination, end user, and intended use affect export authorization?","expected_sources":["EAR_pdf1.pdf","EAR_pdf2.pdf"]},
+  {"id":"colorado_roles","type":"direct","question":"What duties do developers and deployers have under the Colorado AI Act?","expected_sources":["CO-AI_pdf1.pdf","CO-AI_pdf2.pdf"]},
+  {"id":"ccpa_rights","type":"direct","question":"What rights do California consumers have over personal information under the CCPA and CPRA?","expected_sources":["CCPA-CPRA_pdf2.pdf"]},
+  {"id":"multi_jurisdiction","type":"multi_document","question":"Compare governance responsibilities for high-risk AI under the EU AI Act and Colorado AI Act.","expected_sources":["EU-AI-ACT.pdf","CO-AI_pdf1.pdf","CO-AI_pdf2.pdf"]},
+  {"id":"unsupported_mars","type":"unsupported","question":"What does the EU AI Act require for AI systems used to establish settlements on Mars?","expected_sources":[],"expected_abstention":true},
+  {"id":"unsupported_private","type":"unsupported","question":"What is the private compliance policy of an unnamed company not included in these documents?","expected_sources":[],"expected_abstention":true}
+]

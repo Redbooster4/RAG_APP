@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+python-dotenv
+qdrant-client==1.20.0
+langchain-qdrant==1.2.0
+langchain-ollama==1.2.0
+PyMuPDF

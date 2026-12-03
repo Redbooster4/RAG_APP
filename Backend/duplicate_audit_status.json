@@ -1,0 +1,14 @@
+{
+  "status": "live_audit_not_completed_network_dns_unavailable",
+  "collection": "regulatory_docs",
+  "reported_collection_points": 1444,
+  "reported_eu_ai_act_points": 932,
+  "user_reported_eu_ai_act_unique_exact_chunks": 466,
+  "user_reported_eu_ai_act_redundant_points_if_all_pairs_are_same_location_insertions": 466,
+  "conditional_collection_size_after_that_cleanup": 978,
+  "independently_verified_point_ids": [],
+  "independently_verified_duplicate_count": null,
+  "independently_verified_payload_schema": false,
+  "deletion_performed": false,
+  "note": "The conditional size assumes all 466 excess chunks are duplicate insertions at the same source location. Identical text at different locations must be preserved; run inspect_duplicates.py with Qdrant access to establish the actual safe deletion count and point IDs."
+}

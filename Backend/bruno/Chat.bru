@@ -1,0 +1,17 @@
+meta {
+  name: Chat
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:8000/api/chat
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "question": "What does this document require?"
+  }
+}

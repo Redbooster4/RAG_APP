@@ -1,0 +1,20 @@
+meta {
+  name: Retrieve Documents
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8000/api/retrieve
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "question": "What is the sample text in this document?",
+    "k": 5,
+    "mode": "dense",
+    "rerank": true
+  }
+}
